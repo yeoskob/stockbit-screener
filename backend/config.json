@@ -1,0 +1,23 @@
+{
+  "endpoint_template": "https://exodus.stockbit.com/emitten/{ticker}/info",
+  "auth_token": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6ImExNWQ5OGE2LTdkYzgtNDM3NS05NDk0LTEyOWJlM2RlODVkNCIsInR5cCI6IkpXVCJ9.eyJkYXRhIjp7InVzZSI6Inllb3Nrb2JyYXRhIiwiZW1hIjoieWVvc19rQHlhaG9vLmNvbSIsImZ1bCI6Illlb3NrIiwic2VzIjoiMFhrRUVtNk9hRFBMdnpOSyIsImR2YyI6ImY1NjJjZTQzOTZlNmY3OTRjZDgyZjA4OGM3Mzc4ZTE5IiwidWlkIjoxMzM3MjQsImNvdSI6IklEIn0sImV4cCI6MTc3NDcyNDk3MSwiaWF0IjoxNzc0NjM4NTcxLCJpc3MiOiJTVE9DS0JJVCIsImp0aSI6IjY0MjI4YWNhLWIyMTMtNDZiNy1iZTcwLWVkNTljYTM3YzBhMiIsIm5iZiI6MTc3NDYzODU3MSwidmVyIjoidjEifQ.NRZ6fx6czC6A9ic-XB6XdZ-FQch_lfm0OEOTrORIhJl2UwSWTssQMDDLVz1OxkIwYn8FYImaJ82KuEi0o19iHgOuDDNQlLMftlcrLs9jhD0Up0-DfW1q8dYN4eFz7SGiBVOsf7nWGtI_h2Vljjfj1FGC5Lq4p8PXpIil45xfAqFpVGyFiIvMPagsv8tTpc9GVR9EJxCNA-5WPcWFi0kLOXteSzBOXeL_H264yJ270o4FStkh1qJvakTs59xD3UONcEfaPwVFOCq8iy-_QdUBQezE_o725DkChffczjox3ibfE1XJjdUB4BF39kkR0YixJ6va8AWer1fSHN8bGp-UoA",
+  "field_map": {
+    "change": "data.change",
+    "bid": "data.orderbook.bid",
+    "volume": "data.orderbook.bid.volume",
+    "offer": "data.orderbook.offer"
+  },
+  "watchlist": [
+    "BBCA",
+    "BBRI",
+    "TLKM",
+    "ASII",
+    "GOTO",
+    "BMRI",
+    "UNVR",
+    "ICBP",
+    "ADRO",
+    "BYAN"
+  ],
+  "orderbook_template": "https://exodus.stockbit.com/paywall/eligibility/check?company={ticker}&features=PAYWALL_FEATURE_ORDERBOOK&features=PAYWALL_FEATURE_RUNNING_TRADE"
+}
